@@ -1,0 +1,20 @@
+2026-06-01 06:51:15 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20260601.log
+2026-06-01 06:51:15 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20260601.log
+2026-06-01 06:51:15 | INFO     | trading_bot | BinanceFuturesClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 06:51:15 | INFO     | trading_bot | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=— stop=—
+2026-06-01 06:51:15 | DEBUG    | trading_bot | REQUEST  POST /fapi/v1/order  params={"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": "0.001", "timestamp": 1748790000000, "recvWindow": 5000}
+2026-06-01 06:51:15 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order  status=200  body={"orderId": 4571823456, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "x-abc123", "price": "0", "avgPrice": "67842.30", "origQty": "0.001", "executedQty": "0.001", "type": "MARKET", "side": "BUY"}
+2026-06-01 06:51:15 | INFO     | trading_bot | Order response: {"orderId": 4571823456, "symbol": "BTCUSDT", "status": "FILLED", "avgPrice": "67842.30", "origQty": "0.001", "executedQty": "0.001", "type": "MARKET", "side": "BUY"}
+2026-06-01 06:51:15 | INFO     | trading_bot | Order result | id=4571823456 status=FILLED executedQty=0.001 avgPrice=67842.30
+2026-06-01 06:51:15 | INFO     | trading_bot | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000 stop=—
+2026-06-01 06:51:15 | DEBUG    | trading_bot | REQUEST  POST /fapi/v1/order  params={"symbol": "BTCUSDT", "side": "SELL", "type": "LIMIT", "quantity": "0.001", "price": "70000", "timeInForce": "GTC"}
+2026-06-01 06:51:15 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order  status=200  body={"orderId": 4571823789, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "x-def456", "price": "70000", "avgPrice": "0", "origQty": "0.001", "executedQty": "0", "type": "LIMIT", "side": "SELL"}
+2026-06-01 06:51:15 | INFO     | trading_bot | Order response: {"orderId": 4571823789, "symbol": "BTCUSDT", "status": "NEW", "price": "70000", "origQty": "0.001", "executedQty": "0", "type": "LIMIT", "side": "SELL"}
+2026-06-01 06:51:15 | INFO     | trading_bot | Order result | id=4571823789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 06:51:15 | WARNING  | trading_bot | Validation failed: Side must not be provided as INVALID. Must be one of: BUY, SELL.
+2026-06-01 06:51:15 | INFO     | trading_bot | Order request | symbol=ETHUSDT side=BUY type=STOP_MARKET qty=0.01 price=— stop=3400
+2026-06-01 06:51:15 | DEBUG    | trading_bot | REQUEST  POST /fapi/v1/order  params={"symbol": "ETHUSDT", "side": "BUY", "type": "STOP_MARKET", "quantity": "0.01", "stopPrice": "3400"}
+2026-06-01 06:51:15 | DEBUG    | trading_bot | RESPONSE POST /fapi/v1/order  status=200  body={"orderId": 7823910123, "symbol": "ETHUSDT", "status": "NEW", "origQty": "0.01", "executedQty": "0", "type": "STOP_MARKET", "side": "BUY", "stopPrice": "3400"}
+2026-06-01 06:51:15 | INFO     | trading_bot | Order response: {"orderId": 7823910123, "symbol": "ETHUSDT", "status": "NEW", "origQty": "0.01", "type": "STOP_MARKET", "side": "BUY", "stopPrice": "3400"}
+2026-06-01 06:51:15 | INFO     | trading_bot | Order result | id=7823910123 status=NEW executedQty=0 avgPrice=None
+2026-06-01 06:51:50 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20260601.log
